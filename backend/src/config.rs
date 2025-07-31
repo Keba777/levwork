@@ -1,6 +1,6 @@
-use std::env;
 use dotenvy::dotenv;
-use sqlx::{PgPool, postgres::PgPoolOptions};
+use sqlx::{postgres::PgPoolOptions, PgPool};
+use std::env;
 
 #[derive(Clone)] // Add Clone derive
 pub struct AppState {
@@ -10,8 +10,7 @@ pub struct AppState {
 pub async fn init_config() -> AppState {
     dotenv().ok();
 
-    let database_url = env::var("DATABASE_URL")
-        .expect("DATABASE_URL must be set in .env");
+    let database_url = env::var("DATABASE_URL").expect("DATABASE_URL must be set in .env");
 
     let pool = PgPoolOptions::new()
         .max_connections(5)

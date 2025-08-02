@@ -1,5 +1,5 @@
 use crate::models::profile::Profile;
-use sqlx::{PgPool, Error};
+use sqlx::{Error, PgPool};
 use uuid::Uuid;
 
 pub async fn create_profile(pool: &PgPool, profile: &Profile) -> Result<(), Error> {

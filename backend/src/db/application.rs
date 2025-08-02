@@ -1,13 +1,10 @@
-use sqlx::{PgPool, Error};
-use uuid::Uuid;
-use chrono::Utc;
 use crate::models::application::{Application, ApplicationStatus};
+use chrono::Utc;
+use sqlx::{Error, PgPool};
+use uuid::Uuid;
 
 /// Create new application
-pub async fn create_application(
-    pool: &PgPool,
-    app: Application,
-) -> Result<Application, Error> {
+pub async fn create_application(pool: &PgPool, app: Application) -> Result<Application, Error> {
     let now = Utc::now().naive_utc();
     sqlx::query_as!(
         Application,

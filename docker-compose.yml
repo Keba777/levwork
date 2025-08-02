@@ -10,13 +10,30 @@ services:
       - pgdata:/var/lib/postgresql/data
     ports:
       - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  hardhat:
+    image: node:18
+    working_dir: /app
+    volumes:
+      - ./contracts:/app
+    ports:
+      - "8545:8545"
+    command: sh -c "npm install && npx hardhat node --hostname 0.0.0.0"
 
   contracts:
     build:
       context: ./contracts
     working_dir: /app
-    ports:
-      - "8545:8545"
+    depends_on:
+      - hardhat
+    command: sh -c "npm install" 
+    volumes:
+      - ./contracts:/app
 
   deployer:
     image: node:18
@@ -24,23 +41,33 @@ services:
     volumes:
       - ./contracts:/app
     depends_on:
+      - hardhat
       - contracts
     command: >
-      sh -c "sleep 5 && npm install && npx hardhat run scripts/deploy.js --network localhost"
+      sh -c "sleep 10 && npm install && npx hardhat run scripts/deploy.js --network localhost"
 
   backend:
     build:
       context: ./backend
     depends_on:
-      - db
-      - deployer
+      db:
+        condition: service_healthy
+      deployer:
+        condition: service_completed_successfully
     ports:
       - "8000:8000"
     env_file:
       - ./backend/.env
     command: ["./levwork-backend"]
     environment:
-      LOCALHOST_RPC_URL: http://contracts:8545
+      LOCALHOST_RPC_URL: http://hardhat:8545
+      DATABASE_URL: postgres://postgres:postgres@db:5432/levwork
+    networks:
+      - default
 
 volumes:
   pgdata:
+
+networks:
+  default:
+    driver: bridge

@@ -1,7 +1,7 @@
-use sqlx::{PgPool, Error};
-use uuid::Uuid;
-use chrono::Utc;
 use crate::models::job::Job;
+use chrono::Utc;
+use sqlx::{Error, PgPool};
+use uuid::Uuid;
 
 pub async fn create_job(pool: &PgPool, job: Job) -> Result<Job, Error> {
     let now = Utc::now().naive_utc();
@@ -41,9 +41,13 @@ pub async fn get_all_jobs(pool: &PgPool) -> Result<Vec<Job>, Error> {
 }
 
 pub async fn get_jobs_by_client_id(pool: &PgPool, client_id: Uuid) -> Result<Vec<Job>, Error> {
-    sqlx::query_as!(Job, "SELECT * FROM jobs WHERE client_id = $1 ORDER BY created_at DESC", client_id)
-        .fetch_all(pool)
-        .await
+    sqlx::query_as!(
+        Job,
+        "SELECT * FROM jobs WHERE client_id = $1 ORDER BY created_at DESC",
+        client_id
+    )
+    .fetch_all(pool)
+    .await
 }
 
 pub async fn update_job(pool: &PgPool, job: Job) -> Result<Job, Error> {
@@ -78,7 +82,11 @@ pub async fn update_job(pool: &PgPool, job: Job) -> Result<Job, Error> {
     .await
 }
 
-pub async fn update_job_filled_status(pool: &PgPool, id: Uuid, is_filled: bool) -> Result<Job, Error> {
+pub async fn update_job_filled_status(
+    pool: &PgPool,
+    id: Uuid,
+    is_filled: bool,
+) -> Result<Job, Error> {
     let now = Utc::now().naive_utc();
     sqlx::query_as!(
         Job,

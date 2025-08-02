@@ -1,5 +1,6 @@
 const fs = require('fs');
-const dotenvPath = "../backend/.env"; 
+const path = require('path');
+const dotenvPath = path.resolve(__dirname, "../backend/.env");
 
 async function main() {
   const [deployer] = await ethers.getSigners();
@@ -13,16 +14,36 @@ async function main() {
 
   console.log("JobContract deployed to:", contractAddress);
 
-  // Append or update .env
-  let env = fs.readFileSync(dotenvPath, "utf8");
-  env = env.replace(/JOB_CONTRACT_ADDRESS_LOCALHOST=.*/g, `JOB_CONTRACT_ADDRESS_LOCALHOST=${contractAddress}`);
-  if (!env.includes("JOB_CONTRACT_ADDRESS_LOCALHOST")) {
-    env += `\nJOB_CONTRACT_ADDRESS_LOCALHOST=${contractAddress}`;
+  let envContent = "";
+
+  try {
+    envContent = fs.existsSync(dotenvPath)
+      ? fs.readFileSync(dotenvPath, "utf8")
+      : "";
+  } catch (err) {
+    console.warn("Failed to read .env file, creating new one...");
   }
-  fs.writeFileSync(dotenvPath, env);
+
+  const envLines = envContent.split("\n").filter(Boolean);
+  let found = false;
+
+  const newLines = envLines.map((line) => {
+    if (line.startsWith("JOB_CONTRACT_ADDRESS_LOCALHOST=")) {
+      found = true;
+      return `JOB_CONTRACT_ADDRESS_LOCALHOST=${contractAddress}`;
+    }
+    return line;
+  });
+
+  if (!found) {
+    newLines.push(`JOB_CONTRACT_ADDRESS_LOCALHOST=${contractAddress}`);
+  }
+
+  fs.writeFileSync(dotenvPath, newLines.join("\n") + "\n");
+  console.log(`✅ Contract address written to .env: ${dotenvPath}`);
 }
 
 main().catch((error) => {
-  console.error(error);
+  console.error("❌ Deployment failed:", error);
   process.exitCode = 1;
 });

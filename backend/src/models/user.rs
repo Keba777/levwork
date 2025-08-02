@@ -1,9 +1,9 @@
-use serde::{Serialize, Deserialize};
-use uuid::Uuid;
-use sqlx::FromRow;
 use chrono::NaiveDateTime;
+use serde::{Deserialize, Serialize};
+use sqlx::FromRow;
+use uuid::Uuid;
 
-#[derive(Debug, Serialize, Deserialize, FromRow, sqlx::Type)]
+#[derive(sqlx::Type, Debug)]
 #[sqlx(type_name = "user_role", rename_all = "UPPERCASE")]
 pub enum UserRole {
     Admin,

@@ -1,14 +1,10 @@
-import { Button } from "@/components/ui/button";
-import { ArrowBigDownDashIcon } from "lucide-react";
+import NavBar from "@/components/common/NavBar";
 
 
 export default function Home() {
   return (
    <div>
-      <Button >
-        <ArrowBigDownDashIcon/>
-        Click Here
-      </Button>
+     
    </div>
   );
 }

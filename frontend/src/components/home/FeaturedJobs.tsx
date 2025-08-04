@@ -35,8 +35,8 @@ const FeaturedJobs = () => {
     },
   ];
   return (
-    <div className="px-24 py-16">
-      <h2 className="text-2xl font-bold mb-6">Featured Jobs</h2>
+    <div className="md:px-2 lg:px-4 xl:px-8 2xl:px-16 py-4 md:py-6 lg:py-10 xl:py-16">
+      <h2 className="text-2xl font-bold mb-3 lg:mb-6">Featured Jobs</h2>
       <div className="space-y-6">
         {featuredJobs.map((job, index) => (
           <div

@@ -27,7 +27,6 @@ export default async function RootLayout({
     <html lang="en">
       <body className={`${inter.variable} antialiased`}>
         {/* <ContextProvider cookies={cookies}> */}
-          <NavBar/>
           <main className="px-4 sm:px-6 md:px-8 lg:px-16 xl:px-20 2xl:px-32">
             {children}
           </main>

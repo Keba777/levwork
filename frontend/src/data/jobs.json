@@ -1,0 +1,332 @@
+[
+  {
+    "id": "1",
+    "title": "Build a Responsive E-commerce Website",
+    "category": "Web Development",
+    "description": "We’re a startup seeking a web developer to create a responsive e-commerce site using React and Node.js. Features include a product catalog, shopping cart, and payment integration with Stripe. Collaborate with our design team to ensure a seamless UX. Must have a portfolio of similar projects. Project timeline: 2–3 months with weekly check-ins.",
+    "skills": ["React", "Node.js", "JavaScript", "Stripe", "CSS"],
+    "budget": 5000,
+    "deadline": "2025-12-15"
+  },
+  {
+    "id": "2",
+    "title": "Design a Mobile App UI",
+    "category": "Design & Creative",
+    "description": "Looking for a UI/UX designer to create a modern, user-friendly interface for a fitness tracking mobile app. Deliverables include wireframes and high-fidelity mockups in Figma. Must align with our brand guidelines (provided). Experience with mobile app design required. Project duration: 4 weeks.",
+    "skills": ["UI/UX Design", "Figma", "Wireframing", "Prototyping"],
+    "budget": 1200,
+    "deadline": "2025-10-15"
+  },
+  {
+    "id": "3",
+    "title": "Write SEO-Optimized Blog Posts",
+    "category": "Writing & Translation",
+    "description": "We need a content writer to produce 8 SEO-optimized blog posts (700–900 words each) for our travel website. Topics include destination guides and travel tips. Must be skilled in keyword research and on-page SEO. Deliverables in Google Docs. Project duration: 1 month.",
+    "skills": ["Content Writing", "SEO", "Keyword Research", "Blog Writing"],
+    "budget": 700,
+    "deadline": "2025-10-20"
+  },
+  {
+    "id": "4",
+    "title": "Develop a Fitness Tracking Mobile App",
+    "category": "Mobile Development",
+    "description": "Seeking a mobile developer to build a fitness tracking app for iOS and Android using React Native. Features include workout logging, progress tracking, and wearable integration. Work with our product manager to refine scope. Experience with Firebase required. Project timeline: 3–4 months.",
+    "skills": ["React Native", "Firebase", "Mobile Development", "REST API"],
+    "budget": 7000,
+    "deadline": "2026-01-10"
+  },
+  {
+    "id": "5",
+    "title": "Create Social Media Ad Campaign",
+    "category": "Sales & Marketing",
+    "description": "We need a marketing specialist to design and manage a social media ad campaign on Instagram and Facebook. Tasks include ad copywriting, targeting, and performance tracking. Experience with Meta Ads Manager required. Project duration: 6 weeks with ongoing optimization.",
+    "skills": [
+      "Social Media Marketing",
+      "Meta Ads",
+      "Digital Marketing",
+      "Analytics"
+    ],
+    "budget": 1000,
+    "deadline": "2025-11-01"
+  },
+  {
+    "id": "6",
+    "title": "Set Up a Customer Support Chatbot",
+    "category": "AI & Machine Learning",
+    "description": "Looking for an AI developer to create a customer support chatbot using Dialogflow. The chatbot should handle FAQs and integrate with our website. Provide a portfolio of previous chatbot projects. Must include documentation. Project timeline: 2 months.",
+    "skills": [
+      "Dialogflow",
+      "JavaScript",
+      "Chatbot Development",
+      "API Integration"
+    ],
+    "budget": 2500,
+    "deadline": "2025-12-15"
+  },
+  {
+    "id": "7",
+    "title": "Develop a Custom WordPress Theme",
+    "category": "Web Development",
+    "description": "We need a WordPress developer to create a custom theme for our blog. The theme should be responsive and optimized for SEO. Must be compatible with the latest WordPress version. Provide examples of previous themes. Project timeline: 5 weeks.",
+    "skills": ["WordPress", "PHP", "CSS", "Theme Development"],
+    "budget": 1800,
+    "deadline": "2025-11-20"
+  },
+  {
+    "id": "8",
+    "title": "Create a 2D Animated Explainer Video",
+    "category": "Video & Animation",
+    "description": "Seeking a motion graphics designer to produce a 90-second animated explainer video for our startup. Script and voiceover provided. Must use After Effects for smooth animations. Deliverables in MP4 format. Project duration: 3 weeks.",
+    "skills": [
+      "Motion Graphics",
+      "After Effects",
+      "Animation",
+      "Video Production"
+    ],
+    "budget": 800,
+    "deadline": "2025-10-05"
+  },
+  {
+    "id": "9",
+    "title": "Perform Financial Analysis",
+    "category": "Finance & Accounting",
+    "description": "We need a financial analyst to conduct a profitability analysis for our retail business. Deliverables include a detailed report with projections and recommendations. Must be proficient in Excel and financial modeling. Project duration: 6 weeks.",
+    "skills": [
+      "Financial Analysis",
+      "Excel",
+      "Financial Modeling",
+      "Data Visualization"
+    ],
+    "budget": 1500,
+    "deadline": "2025-12-01"
+  },
+  {
+    "id": "10",
+    "title": "Design a Brand Logo",
+    "category": "Design & Creative",
+    "description": "Looking for a graphic designer to create a minimalist logo for our tech startup. Deliverables include source files in AI, PNG, and SVG formats. Provide a portfolio of previous logo designs. Project duration: 2 weeks.",
+    "skills": [
+      "Graphic Design",
+      "Adobe Illustrator",
+      "Branding",
+      "Logo Design"
+    ],
+    "budget": 500,
+    "deadline": "2025-09-30"
+  },
+  {
+    "id": "11",
+    "title": "Develop a Blockchain-Based Voting System",
+    "category": "Blockchain & Web3",
+    "description": "We need a blockchain developer to build a secure voting system using Ethereum smart contracts. The system should ensure transparency and immutability. Must have experience with Solidity and Web3.js. Project timeline: 3 months.",
+    "skills": ["Solidity", "Web3.js", "Ethereum", "Blockchain Development"],
+    "budget": 6000,
+    "deadline": "2026-01-20"
+  },
+  {
+    "id": "12",
+    "title": "Translate Technical Documents",
+    "category": "Writing & Translation",
+    "description": "Seeking a translator to convert technical manuals from English to German. Content includes 5000 words across 5 documents. Must be a native German speaker with experience in technical translation. Project duration: 3 weeks.",
+    "skills": ["Translation", "German", "Technical Writing", "Localization"],
+    "budget": 600,
+    "deadline": "2025-10-01"
+  },
+  {
+    "id": "13",
+    "title": "Optimize Network Infrastructure",
+    "category": "IT & Networking",
+    "description": "We need a network engineer to optimize our company’s network infrastructure for better performance. Tasks include configuring routers, firewalls, and VPNs. Must have experience with Cisco equipment. Project duration: 5 weeks.",
+    "skills": ["Network Administration", "Cisco", "Firewalls", "VPN"],
+    "budget": 2000,
+    "deadline": "2025-11-25"
+  },
+  {
+    "id": "14",
+    "title": "Develop a 2D Mobile Game",
+    "category": "Game Development",
+    "description": "Looking for a game developer to create a 2D mobile game using Unity. The game should include 5 levels and a leaderboard. Provide a portfolio of previous games. Project timeline: 3 months.",
+    "skills": ["Unity", "C#", "Game Development", "Mobile Development"],
+    "budget": 4000,
+    "deadline": "2026-01-15"
+  },
+  {
+    "id": "15",
+    "title": "Create Product Packaging Designs",
+    "category": "Design & Creative",
+    "description": "We need a designer to create eco-friendly packaging for our skincare product line. Deliverables include mockups and source files in Adobe Illustrator. Must align with our brand’s aesthetic. Project duration: 4 weeks.",
+    "skills": [
+      "Packaging Design",
+      "Adobe Illustrator",
+      "Graphic Design",
+      "Branding"
+    ],
+    "budget": 900,
+    "deadline": "2025-10-20"
+  },
+  {
+    "id": "16",
+    "title": "Analyze Customer Data",
+    "category": "Data Science & Analytics",
+    "description": "Seeking a data analyst to analyze customer behavior data for our e-commerce platform. Deliverables include a report with insights and visualizations. Must be proficient in Python and Tableau. Project duration: 6 weeks.",
+    "skills": ["Python", "Tableau", "Data Analysis", "Data Visualization"],
+    "budget": 1500,
+    "deadline": "2025-12-01"
+  },
+  {
+    "id": "17",
+    "title": "Develop a Chrome Extension",
+    "category": "Web Development",
+    "description": "We need a developer to create a Chrome extension for productivity tracking. Features include time logging and task management. Must be proficient in JavaScript and Chrome API. Provide examples of previous extensions. Project timeline: 5 weeks.",
+    "skills": [
+      "JavaScript",
+      "Chrome API",
+      "Web Development",
+      "Extension Development"
+    ],
+    "budget": 1800,
+    "deadline": "2025-11-10"
+  },
+  {
+    "id": "18",
+    "title": "Draft Legal Contracts",
+    "category": "Legal",
+    "description": "Seeking a legal professional to draft 5 service contracts for our consulting firm. Must have experience in contract law and attention to detail. Deliverables in Word format. Project duration: 3 weeks.",
+    "skills": [
+      "Contract Law",
+      "Legal Writing",
+      "Document Drafting",
+      "Attention to Detail"
+    ],
+    "budget": 800,
+    "deadline": "2025-10-05"
+  },
+  {
+    "id": "19",
+    "title": "Design a SaaS Dashboard",
+    "category": "Design & Creative",
+    "description": "We need a UI designer to create a user-friendly dashboard for our SaaS product. Deliverables include wireframes and high-fidelity mockups in Figma. Experience with SaaS UI design required. Project duration: 4 weeks.",
+    "skills": ["UI/UX Design", "Figma", "Wireframing", "Prototyping"],
+    "budget": 1200,
+    "deadline": "2025-10-15"
+  },
+  {
+    "id": "20",
+    "title": "Set Up Email Marketing Campaign",
+    "category": "Sales & Marketing",
+    "description": "We need a marketing specialist to design an email campaign for our SaaS product. Tasks include creating templates, segmenting audiences, and tracking performance. Experience with Mailchimp required. Project duration: 1 month.",
+    "skills": [
+      "Email Marketing",
+      "Mailchimp",
+      "Digital Marketing",
+      "Analytics"
+    ],
+    "budget": 900,
+    "deadline": "2025-10-25"
+  },
+  {
+    "id": "21",
+    "title": "Configure a CRM System",
+    "category": "Admin & Customer Support",
+    "description": "We need a CRM specialist to set up HubSpot for our sales team. Tasks include data migration, workflow automation, and training. Must have experience with HubSpot or Salesforce. Project duration: 6 weeks.",
+    "skills": ["HubSpot", "CRM", "Data Migration", "Workflow Automation"],
+    "budget": 1500,
+    "deadline": "2025-11-30"
+  },
+  {
+    "id": "22",
+    "title": "Develop an AI Predictive Model",
+    "category": "AI & Machine Learning",
+    "description": "Seeking an AI developer to build a machine learning model for predicting customer churn. Must be proficient in Python and TensorFlow. Deliverables include model code and documentation. Project timeline: 3 months.",
+    "skills": ["Python", "TensorFlow", "Machine Learning", "Data Science"],
+    "budget": 6000,
+    "deadline": "2026-01-20"
+  },
+  {
+    "id": "23",
+    "title": "Create a Promotional Video",
+    "category": "Video & Animation",
+    "description": "We need a video editor to create a 1-minute promotional video for our product launch. Raw footage provided. Include text overlays, music, and transitions. Experience with Adobe Premiere required. Deliverables in MP4 format. Project duration: 2 weeks.",
+    "skills": [
+      "Video Editing",
+      "Adobe Premiere",
+      "Motion Graphics",
+      "Video Production"
+    ],
+    "budget": 400,
+    "deadline": "2025-09-25"
+  },
+  {
+    "id": "24",
+    "title": "Write a Business Plan",
+    "category": "Writing & Translation",
+    "description": "Seeking a business writer to create a comprehensive business plan for our tech startup. Include market analysis, financial projections, and growth strategy. Experience with startup pitches required. Project duration: 1 month.",
+    "skills": [
+      "Business Writing",
+      "Market Analysis",
+      "Financial Projections",
+      "Content Writing"
+    ],
+    "budget": 1000,
+    "deadline": "2025-11-01"
+  },
+  {
+    "id": "25",
+    "title": "Design a 3D Product Model",
+    "category": "Engineering & Architecture",
+    "description": "We need a 3D designer to create a detailed product model for our hardware startup. Deliverables include 3D renderings and CAD files. Must be proficient in AutoCAD or Blender. Project duration: 5 weeks.",
+    "skills": ["AutoCAD", "Blender", "3D Modeling", "CAD Design"],
+    "budget": 2000,
+    "deadline": "2025-11-25"
+  },
+  {
+    "id": "26",
+    "title": "Optimize Google Ads Campaign",
+    "category": "Sales & Marketing",
+    "description": "Looking for a Google Ads specialist to optimize a campaign for our online store. Tasks include keyword research, ad copywriting, and conversion tracking. Experience with Google Analytics required. Project duration: 1 month.",
+    "skills": ["Google Ads", "Google Analytics", "PPC", "Digital Marketing"],
+    "budget": 1000,
+    "deadline": "2025-11-01"
+  },
+  {
+    "id": "27",
+    "title": "Develop a DeFi Application",
+    "category": "Blockchain & Web3",
+    "description": "We need a blockchain developer to build a decentralized finance (DeFi) app on Ethereum. Features include staking and yield farming. Must have experience with Solidity and smart contracts. Project timeline: 3 months.",
+    "skills": ["Solidity", "Ethereum", "Smart Contracts", "Web3.js"],
+    "budget": 7000,
+    "deadline": "2026-01-30"
+  },
+  {
+    "id": "28",
+    "title": "Perform Data Entry Tasks",
+    "category": "Admin & Customer Support",
+    "description": "Seeking a data entry specialist to input product information into our e-commerce database. Tasks include entering details and verifying accuracy. Must be proficient in Excel and Google Sheets. Project duration: 1 month.",
+    "skills": ["Data Entry", "Excel", "Google Sheets", "Accuracy"],
+    "budget": 400,
+    "deadline": "2025-10-01"
+  },
+  {
+    "id": "29",
+    "title": "Create Data Visualizations",
+    "category": "Data Science & Analytics",
+    "description": "We need a data scientist to create 5 interactive visualizations for a market research report. Data provided. Must be proficient in D3.js or Power BI. Deliverables in HTML or Power BI format. Project duration: 3 weeks.",
+    "skills": ["D3.js", "Power BI", "Data Visualization", "Data Analysis"],
+    "budget": 800,
+    "deadline": "2025-10-10"
+  },
+  {
+    "id": "30",
+    "title": "Develop a Network Security Plan",
+    "category": "IT & Networking",
+    "description": "Seeking a cybersecurity expert to develop a network security plan for our startup. Tasks include risk assessment, firewall setup, and employee training. Must have experience with penetration testing. Project duration: 6 weeks.",
+    "skills": [
+      "Cybersecurity",
+      "Penetration Testing",
+      "Network Security",
+      "Firewalls"
+    ],
+    "budget": 2200,
+    "deadline": "2025-12-10"
+  }
+]

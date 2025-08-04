@@ -1,5 +1,6 @@
 import FeaturedJobs from "@/components/home/FeaturedJobs";
 import Hero from "@/components/home/Hero";
+import NavBar from "@/components/layout/NavBar";
 import { Badge } from "@/components/ui/badge";
 import {
   Card,
@@ -12,6 +13,7 @@ import { CalendarClock, ShieldCheck, UserCheck } from "lucide-react";
 export default function Home() {
   return (
     <div>
+      <NavBar/>
       <Hero />
       <FeaturedJobs />
       <div className="px-24 pb-16">

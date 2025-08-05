@@ -57,7 +57,9 @@ const FreelancerDashboard = () => {
         </div>
         {/* Main content */}
         <div className="col-span-1 md:col-span-3">
-          <h2 className="text-5xl font-bold mb-8">Job Feed</h2>
+          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-5 lg:mb-8">
+            Job Feed
+          </h2>
           {currentJobs.length > 0 ? (
             <>
               {currentJobs.map((job) => (

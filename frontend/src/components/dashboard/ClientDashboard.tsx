@@ -23,6 +23,9 @@ const ClientDashboard = () => {
     <div className="py-8">
       {/* Mobile top bar with menu icon and logo */}
       <div className="flex justify-between items-center mb-6 md:hidden px-4">
+        <h1 className="text-xl font-bold">
+          <Link href="/">LevWork</Link>
+        </h1>
         <Sheet>
           <SheetTrigger asChild>
             <button>
@@ -33,9 +36,6 @@ const ClientDashboard = () => {
             <Sidebar />
           </SheetContent>
         </Sheet>
-        <h1 className="text-xl font-bold">
-          <Link href="/">LevWork</Link>
-        </h1>
       </div>
       <div className="grid grid-cols-1 md:grid-cols-4 gap-6 px-4">
         <div className="md:col-span-1 hidden md:block">
